@@ -7,7 +7,7 @@ LABEL maintainer="ZHAO Xudong <zxdong@gmail.com>"
 LABEL description="This is Docker image for electerm-web"
 LABEL url="https://github.com/electerm/electerm-web-docker"
 LABEL vendor="electerm"
-LABEL version="6.0.6"
+LABEL version="6.2.8"
 
 # Additional standard Docker labels
 LABEL org.opencontainers.image.title="electerm-web"
@@ -15,7 +15,7 @@ LABEL org.opencontainers.image.description="Docker image for electerm-web - SSH/
 LABEL org.opencontainers.image.source="https://github.com/electerm/electerm-web-docker"
 LABEL org.opencontainers.image.url="https://github.com/electerm/electerm-web-docker"
 LABEL org.opencontainers.image.documentation="https://github.com/electerm/electerm-web-docker"
-LABEL org.opencontainers.image.version="6.0.6"
+LABEL org.opencontainers.image.version="6.2.8"
 LABEL org.opencontainers.image.created=$BUILD_DATE
 LABEL org.opencontainers.image.authors="ZHAO Xudong <zxdong@gmail.com>"
 LABEL org.opencontainers.image.vendor="electerm"
@@ -39,7 +39,7 @@ USER electerm:electerm
 # Pin the release source together with the version labels. ELECTERM_WEB_REF also accepts
 # a branch or tag for development builds.
 # BASE_PATH support landed in 5.10.x, so anything older ignores the env var.
-ARG ELECTERM_WEB_REF=81eabce8ec2cc95ea85aa089fd125169db4bca5f
+ARG ELECTERM_WEB_REF=632886d8b3994beb5c92d192926e5a104e4bdfa0
 
 # Clone and build the application
 RUN git init electerm-web
