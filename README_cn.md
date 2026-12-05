@@ -110,6 +110,7 @@ https://hub.docker.com/r/zxdong262/electerm-web
 - [electerm-ios](https://github.com/electerm/electerm-ios)：iOS 端应用
 - [electerm online](https://cloud.electerm.org)：公共免费在线 electerm 应用
 - [electerm AI](https://ai.electerm.org)：面向 electerm 用户的免费 AI
+- [Electerm 文档](https://docs.electerm.org)
 - [theme.electerm.org](https://theme.electerm.org)：主题在线编辑、实时预览与分享
 - [electerm demo](https://demo.electerm.org)：在线演示
 - [electerm deb repo](https://repos.electerm.org/deb)：Debian 软件源
